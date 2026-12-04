@@ -1,0 +1,1 @@
+# Python >= 3.10. Standard library only; no mandatory pip dependencies.

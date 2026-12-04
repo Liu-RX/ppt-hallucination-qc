@@ -1,0 +1,43 @@
+{
+  "judge": {
+    "base_url": "https://MODEL_HOST/v1",
+    "api_key_env": "QC_MODEL_KEY",
+    "model": "deepseek-v4.1-flash",
+    "max_tokens": 32768,
+    "scan_max_tokens": 32768,
+    "timeout": 480,
+    "no_proxy": true
+  },
+  "web": {
+    "search": {
+      "url": "https://SERVICE_HOST/serper/search",
+      "api_key_env": "QC_WEB_KEY",
+      "timeout": 90
+    },
+    "reader": {
+      "url": "https://SERVICE_HOST/jina_reader/read/",
+      "api_key_env": "QC_WEB_KEY",
+      "timeout": 90
+    }
+  },
+  "execution": {
+    "workers": 4,
+    "process_timeout": 3600
+  },
+  "lite_budget": {
+    "max_web_calls": 4,
+    "max_tool_calls": 6
+  },
+  "lite_interventions": {
+    "independent_decisions": true,
+    "verify_effort": "high",
+    "retry_verify_length": false,
+    "semantic_review": true,
+    "semantic_review_max_tokens": 8192,
+    "semantic_review_length_retry_tokens": 32768,
+    "semantic_review_context": "page",
+    "semantic_review_hide_reason": true,
+    "semantic_review_explicit_date": true,
+    "deduplicate_errors": true
+  }
+}

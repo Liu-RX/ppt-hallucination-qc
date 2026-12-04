@@ -1,0 +1,205 @@
+{
+  "server": "10.90.22.39",
+  "repository_commit": "5b31f6708c66f95f8f7a33697c8ca29cc5a1a597",
+  "scope": "Independent content hallucination QC only",
+  "files": [
+    {
+      "path": "tools/content-review/deepseek_adapter.py",
+      "source": "/data1/l00947525/deepseek_trace_review_release_v18_small_first_full_inventory_20261030/tools/content-review/deepseek_adapter.py",
+      "sha256": "0271010985d0b504264a0d6b71e8f4f2c896c886b164d7c2e7a8c04e8d771c3e",
+      "bytes": 5859
+    },
+    {
+      "path": "tools/content-review/export_archive_qc.py",
+      "source": "/data1/l00947525/deepseek_trace_review_release_v18_small_first_full_inventory_20261030/tools/content-review/export_archive_qc.py",
+      "sha256": "d481ad9081f0b4402652f84f7379e630ab590304a78091e26c2afc3f1e4b42c8",
+      "bytes": 5819
+    },
+    {
+      "path": "tools/content-review/lite_engine.py",
+      "source": "/data1/l00947525/deepseek_trace_review_release_v18_small_first_full_inventory_20261030/tools/content-review/lite_engine.py",
+      "sha256": "dfe736c673b9bbe3c68e803becd834fa31de75f490f3e3ccea1ae6776811fde2",
+      "bytes": 28662
+    },
+    {
+      "path": "tools/content-review/lite_interventions.py",
+      "source": "/data1/l00947525/deepseek_trace_review_release_v18_small_first_full_inventory_20261030/tools/content-review/lite_interventions.py",
+      "sha256": "5a3907aa9c0ee6a072ae7eaecbaf95db1e690cbc027a6050c092dfcad2f6f4d5",
+      "bytes": 6725
+    },
+    {
+      "path": "tools/content-review/lite_numbers.py",
+      "source": "/data1/l00947525/deepseek_trace_review_release_v18_small_first_full_inventory_20261030/tools/content-review/lite_numbers.py",
+      "sha256": "ae9fa4c15ede17d57cf8b48493b48553375b9e09128eae165ce04db6bbb41ff4",
+      "bytes": 2478
+    },
+    {
+      "path": "tools/content-review/README.md",
+      "source": "/data1/l00947525/deepseek_trace_review_release_v18_small_first_full_inventory_20261030/tools/content-review/README.md",
+      "sha256": "83b6a5420f9e46d707d138f1cc41e7537986c3eeffa19477f50a224ad2b98a11",
+      "bytes": 12809
+    },
+    {
+      "path": "tools/content-review/review_config.example.json",
+      "source": "/data1/l00947525/deepseek_trace_review_release_v18_small_first_full_inventory_20261030/tools/content-review/review_config.example.json",
+      "sha256": "54526951e680e1deef49248d50c6b437d064d3835708964e8811f2ff9846eee1",
+      "bytes": 1048
+    },
+    {
+      "path": "tools/content-review/review_lite.py",
+      "source": "/data1/l00947525/deepseek_trace_review_release_v18_small_first_full_inventory_20261030/tools/content-review/review_lite.py",
+      "sha256": "58ef82176b33b849717ccd02b2ebdad6b5e05d4e64467048a9a7bbd3864d2a65",
+      "bytes": 27071
+    },
+    {
+      "path": "tools/content-review/review_severity.py",
+      "source": "/data1/l00947525/deepseek_trace_review_release_v18_small_first_full_inventory_20261030/tools/content-review/review_severity.py",
+      "sha256": "c73dab4e561eb1a21a5749ecb76a097cf9087e35633a4a813b35654def8af794",
+      "bytes": 4863
+    },
+    {
+      "path": "tools/content-review/review_worker.py",
+      "source": "/data1/l00947525/deepseek_trace_review_release_v18_small_first_full_inventory_20261030/tools/content-review/review_worker.py",
+      "sha256": "a55d000a544b66927cbd830a33951e9978b10c6f3a02dc232fe231f97d06163d",
+      "bytes": 3140
+    },
+    {
+      "path": "tools/content-review/runtime.py",
+      "source": "/data1/l00947525/deepseek_trace_review_release_v18_small_first_full_inventory_20261030/tools/content-review/runtime.py",
+      "sha256": "eb7208483e7a6903da61e4c7c6f18096a3ef39a7e1e59ccec65c927bdff5cbe5",
+      "bytes": 393
+    },
+    {
+      "path": "tools/content-review/run_archive_qc.py",
+      "source": "/data1/l00947525/deepseek_trace_review_release_v18_small_first_full_inventory_20261030/tools/content-review/run_archive_qc.py",
+      "sha256": "4faa58a7aad79de44aba474f803d284f570df875684c258a97c10a85e25591e4",
+      "bytes": 30483
+    },
+    {
+      "path": "tools/content-review/run_full_archive_qc.sh",
+      "source": "/data1/l00947525/deepseek_trace_review_release_v18_small_first_full_inventory_20261030/tools/content-review/run_full_archive_qc.sh",
+      "sha256": "0dd78f97c33d1fdc8e32f3db3b32b889a4ae5b7cc95d724e84805ccac93c98dc",
+      "bytes": 1438
+    },
+    {
+      "path": "tools/content-review/semantic_review.py",
+      "source": "/data1/l00947525/deepseek_trace_review_release_v18_small_first_full_inventory_20261030/tools/content-review/semantic_review.py",
+      "sha256": "fcfac9e6bb2a2242ac6d6b0cadea244d1e4626ccf5dd7a3b35f456afc93f68c9",
+      "bytes": 8458
+    },
+    {
+      "path": "tools/content-review/service_tools.py",
+      "source": "/data1/l00947525/deepseek_trace_review_release_v18_small_first_full_inventory_20261030/tools/content-review/service_tools.py",
+      "sha256": "3bdcb82dcb3290de439236dfda9a760f0c62769512683b287b61959e31b3d910",
+      "bytes": 8959
+    },
+    {
+      "path": "tools/content-review/severity_review.py",
+      "source": "/data1/l00947525/deepseek_trace_review_release_v18_small_first_full_inventory_20261030/tools/content-review/severity_review.py",
+      "sha256": "76011a69ee2c1570b50f7740a4a4ac59d6e65a5bee73d7d711d075547f5b633c",
+      "bytes": 15119
+    },
+    {
+      "path": "tools/content-review/trace_input.py",
+      "source": "/data1/l00947525/deepseek_trace_review_release_v18_small_first_full_inventory_20261030/tools/content-review/trace_input.py",
+      "sha256": "6021a30b1396194bc253cbad2ed603490886bdb2675b8ea5771c08a24a28ac79",
+      "bytes": 76908
+    },
+    {
+      "path": "tools/content-review/prompts/lite_scan.txt",
+      "source": "/data1/l00947525/deepseek_trace_review_release_v18_small_first_full_inventory_20261030/tools/content-review/prompts/lite_scan.txt",
+      "sha256": "8189e30609af9dd0a97b3dcd5a425f3b95c5149325dac9e4a697a987048e9d81",
+      "bytes": 1803
+    },
+    {
+      "path": "tools/content-review/prompts/lite_verify.txt",
+      "source": "/data1/l00947525/deepseek_trace_review_release_v18_small_first_full_inventory_20261030/tools/content-review/prompts/lite_verify.txt",
+      "sha256": "3426e10ee8aa17280b6d233ad5edf637ebda532ed9401508223cfd09ea47c131",
+      "bytes": 2317
+    },
+    {
+      "path": "tools/content-review/tests/test_archive_runner.py",
+      "source": "/data1/l00947525/deepseek_trace_review_release_v18_small_first_full_inventory_20261030/tools/content-review/tests/test_archive_runner.py",
+      "sha256": "4f36ad5b773bd302d64c475128ae3355274ad1d58ad3eeb215dc1c210516cb87",
+      "bytes": 16859
+    },
+    {
+      "path": "tools/content-review/tests/test_deepseek_adapter.py",
+      "source": "/data1/l00947525/deepseek_trace_review_release_v18_small_first_full_inventory_20261030/tools/content-review/tests/test_deepseek_adapter.py",
+      "sha256": "e78351047ef6be687a41796739a33f24c09f1c07d755eb315382757533c22a79",
+      "bytes": 5750
+    },
+    {
+      "path": "tools/content-review/tests/test_error_grouping.py",
+      "source": "/data1/l00947525/deepseek_trace_review_release_v18_small_first_full_inventory_20261030/tools/content-review/tests/test_error_grouping.py",
+      "sha256": "abb7bd5b4beace28a2fe62bcb6d43aad69a7a9ab9e165bf92fcaea16cb4f0fa6",
+      "bytes": 4380
+    },
+    {
+      "path": "tools/content-review/tests/test_isolated.py",
+      "source": "/data1/l00947525/deepseek_trace_review_release_v18_small_first_full_inventory_20261030/tools/content-review/tests/test_isolated.py",
+      "sha256": "8d7cdd60e808f2bb14248ad5759836bb20ab10b6cd6e265acf8a1e7e91f87f36",
+      "bytes": 16197
+    },
+    {
+      "path": "tools/content-review/tests/test_json_recovery.py",
+      "source": "/data1/l00947525/deepseek_trace_review_release_v18_small_first_full_inventory_20261030/tools/content-review/tests/test_json_recovery.py",
+      "sha256": "905de12f6faf1ea3a3d6e95f5eb643598533aaf3c35b37c0bb8faa68b7de72d5",
+      "bytes": 7871
+    },
+    {
+      "path": "tools/content-review/tests/test_lite.py",
+      "source": "/data1/l00947525/deepseek_trace_review_release_v18_small_first_full_inventory_20261030/tools/content-review/tests/test_lite.py",
+      "sha256": "0c9c1d73cc84018cca97bea1cd310e3ae0b8a45fd8af14cbe48c99a89d2642e0",
+      "bytes": 10173
+    },
+    {
+      "path": "tools/content-review/tests/test_lite_interventions.py",
+      "source": "/data1/l00947525/deepseek_trace_review_release_v18_small_first_full_inventory_20261030/tools/content-review/tests/test_lite_interventions.py",
+      "sha256": "b9785a6975a3259cbcc3f20fb56b32413152f3dbe79ce9c55ff390771fd6469d",
+      "bytes": 4140
+    },
+    {
+      "path": "tools/content-review/tests/test_screening_metrics.py",
+      "source": "/data1/l00947525/deepseek_trace_review_release_v18_small_first_full_inventory_20261030/tools/content-review/tests/test_screening_metrics.py",
+      "sha256": "ce38d18e99364e030cba30f70ee220d7d34d273873b5a4e1299f57215f477a0f",
+      "bytes": 1678
+    },
+    {
+      "path": "tools/content-review/tests/test_semantic_review.py",
+      "source": "/data1/l00947525/deepseek_trace_review_release_v18_small_first_full_inventory_20261030/tools/content-review/tests/test_semantic_review.py",
+      "sha256": "ff953195a98b31f0022513e4bc5ab71333517a9f66cc00485bab1fa7bf3c7d04",
+      "bytes": 6015
+    },
+    {
+      "path": "tools/content-review/tests/test_service_preflight.py",
+      "source": "/data1/l00947525/deepseek_trace_review_release_v18_small_first_full_inventory_20261030/tools/content-review/tests/test_service_preflight.py",
+      "sha256": "393feaf0877997446741446cbe393dc3a009474245e5e45713a875d2a027c49f",
+      "bytes": 3573
+    },
+    {
+      "path": "tools/content-review/tests/test_severity_review.py",
+      "source": "/data1/l00947525/deepseek_trace_review_release_v18_small_first_full_inventory_20261030/tools/content-review/tests/test_severity_review.py",
+      "sha256": "c64e4be2f0931874fbc7ee4bf0a3d326b6124d586c07b2fdd63fa3034a22c798",
+      "bytes": 12570
+    },
+    {
+      "path": "tools/content-review/tests/test_trace_input.py",
+      "source": "/data1/l00947525/deepseek_trace_review_release_v18_small_first_full_inventory_20261030/tools/content-review/tests/test_trace_input.py",
+      "sha256": "f3f63e4414b11a1d13203d11edef2bfec7d7473480725ab9e975966e02c07ca1",
+      "bytes": 34755
+    },
+    {
+      "path": "lib/judge.py",
+      "source": "/data1/l00947525/deepseek_trace_review_release_v18_small_first_full_inventory_20261030/lib/judge.py",
+      "sha256": "4936e475e7825c0b6efb802c7a3f2721658dc493ca70461db1f649a6e73c5598",
+      "bytes": 8034
+    },
+    {
+      "path": "lib/trace_memory.py",
+      "source": "/data1/l00947525/deepseek_trace_review_release_v18_small_first_full_inventory_20261030/lib/trace_memory.py",
+      "sha256": "6474d838a40261e08ece984da18129722f960108db292c99311981422537f26a",
+      "bytes": 7064
+    }
+  ]
+}
